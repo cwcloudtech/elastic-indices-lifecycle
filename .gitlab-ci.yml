@@ -28,7 +28,8 @@ rollup-x86:
   tags:
     - imagesbuilder
 
-rollup-arm:
+# Disabled: there is no ARM runner any more. Remove the leading dot to enable the job again.
+.rollup-arm:
   stage: publish
   script:
     - setsid ./ci/docker-deliver.sh "arm" "rollup" "7.15.1-1.5"
@@ -58,7 +59,8 @@ backup-x86:
   tags:
     - imagesbuilder
 
-backup-arm:
+# Disabled: there is no ARM runner any more. Remove the leading dot to enable the job again.
+.backup-arm:
   stage: publish
   script:
     - setsid ./ci/docker-deliver.sh "arm" "backup" "7.15.1-1.1"

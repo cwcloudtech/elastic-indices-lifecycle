@@ -1,2 +1,2 @@
-elasticsearch==7.15.1
-pycurl
+elasticsearch==7.17.13
+pycurl==7.45.7
